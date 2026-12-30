@@ -1,35 +1,39 @@
 # Hey, I'm QuaymePro 👋
 
-### Full-Stack Software Engineer | Backend Developer | AI Engineer
+### Software Engineer | Backend Systems | AI & Developer Tools
 
-I build scalable web applications, backend systems, APIs, and AI-powered solutions that solve real-world problems.
+I build reliable backend infrastructure, full-stack applications, and AI-powered developer tools. I enjoy turning complex problems into practical software with clean architecture, thoughtful engineering, and maintainable code.
 
-I'm passionate about writing clean, maintainable code and transforming ideas into functional software products.
+- 🔭 Building backend systems, APIs, and developer-focused products
+- ⚙️ Interested in distributed systems, search, automation, and AI integration
+- 🤝 Open to freelance projects, collaborations, and engineering opportunities
 
-###  What I Do
-- Full-stack web application development
-- Backend engineering and API development
-- AI integration and intelligent applications
-- Database design and optimization
-- Software architecture and development
+## Tech Stack
 
-###  Tech Stack
+**Languages:** Go, TypeScript, JavaScript  
+**Frontend:** React, Next.js  
+**Backend:** Node.js, Go, REST APIs  
+**Data & Infrastructure:** PostgreSQL, Redis, Docker  
+**Tools:** Git, GitHub, CI/CD
 
-- **Languages:** Go, TypeScript, JavaScript
-- **Frontend:** React
-- **Backend:** Node.js, Go
-- **Database:** PostgreSQL
-- **Tools:** Git, GitHub, Docker
+## Featured Projects
 
-###  Featured Projects
+### [Webhook Relay](https://github.com/QuaymePro/webhook-relay)
+Reliable webhook delivery infrastructure with durable event handling, HMAC request signing, retry and replay workflows, idempotency, and SSRF protections. Built with Go, Node.js, PostgreSQL, and Redis.
 
-Explore my repositories to see my work, experiments, and software projects.
+### [Atlas Search](https://github.com/QuaymePro/atlas-search)
+A search engine built from first principles, featuring a crawler, inverted index, TF-IDF/BM25 ranking, a Go API, and a Next.js/TypeScript interface.
 
-###  Let's Connect
+### [Figmake](https://github.com/QuaymePro/figmake)
+A design-to-code tool that turns Figma designs into React code and creates design lockfiles to help AI coding agents preserve design decisions and avoid style drift.
 
-- GitHub: https://github.com/QuaymePro
-- LinkedIn: (https://www.linkedin.com/in/sleon-reeds-4149293bb/)
+## More Projects
 
-I'm open to interesting projects, collaborations, and opportunities.
+Explore my [repositories](https://github.com/QuaymePro?tab=repositories) for more experiments and software projects.
 
-**Let's build something impactful!** 🚀
+## Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/sleon-reeds-4149293bb/)
+- [GitHub](https://github.com/QuaymePro)
+
+I'm open to interesting projects and opportunities. **Let's build something impactful!** 🚀
